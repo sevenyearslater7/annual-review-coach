@@ -1,0 +1,4 @@
+interface:
+  display_name: "年终总结教练"
+  short_description: "从零散记录中找出关键成果，核对数据与个人贡献，写清年度表现"
+  default_prompt: "请用 $annual-review-coach 帮我梳理年终总结。先从我提供的材料中找成果，有关键缺口再一次问我一个问题。"
